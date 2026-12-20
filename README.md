@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# 🚌 UniTrack (Campus Transit)
+# 🚌 BusTracking System 
 
 A state-of-world, premium web application for real-time bus location sharing and tracking, tailored specifically for university campuses. Built with React, Vite, Appwrite, and the OLA Maps SDK.
 
